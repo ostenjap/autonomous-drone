@@ -42,7 +42,7 @@ That's the problem this repo works on.
 
 Every number above was measured on the real drone and is logged in [notes/findings.md](notes/findings.md), including the day it crashed into water because we trusted a byte layout from a different drone's app.
 
-This is research in progress, not a finished product. Real flights so far are tethered or close to the ground. Full A-to-B autonomy works in the simulator and is still being tuned on the real drone.
+**Status: completed.** This v2 is finished: the protocol is decoded, the laptop flies the drone with live video, and the full flight stack, safety layer and simulator are in this repo. Real flights were done indoors, tethered or close to the ground ([watch one here](https://youtube.com/shorts/0Wl3WgYZlJ0)). Full A-to-B autonomy was proven in the simulator. Taking it further on your own drone is what the next section is for.
 
 ![Flight window](docs/flight_ui.png)
 
