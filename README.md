@@ -1,6 +1,8 @@
-# Arixfly Drone v2
+# Autonomous Drone
 
 **Teaching a toy drone to fly itself, using only a laptop and the drone's own app as a guide.**
+
+▶ **[Watch it fly (13 s)](https://youtube.com/shorts/0Wl3WgYZlJ0)**
 
 ## What this is
 
